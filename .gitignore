@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+
+prisma/dev.db
+
+.vscode/
+
+dist/
+
+coverage/
+
+npm-debug.log*

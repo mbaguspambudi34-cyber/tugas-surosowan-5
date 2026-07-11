@@ -1,0 +1,16 @@
+// Helper untuk membuat format response API yang konsisten.
+export const successResponse = (res, message, data = {}, statusCode = 200) => {
+  return res.status(statusCode).json({
+    success: true,
+    message,
+    data,
+  });
+};
+
+export const errorResponse = (res, message, errors = [], statusCode = 400) => {
+  return res.status(statusCode).json({
+    success: false,
+    message,
+    errors,
+  });
+};
